@@ -2,7 +2,7 @@
 
 Aplikasi web pemesanan tiket bioskop berbasis **React**. Pengguna dapat melihat daftar film, memilih bioskop dan jadwal, memilih kursi, melakukan pembayaran, dan melihat tiket yang sudah dibeli.
 
-Repo ini adalah **frontend**. Backend REST API-nya ada di [tubes-pbo](https://github.com/JeffryVisnu/tubes-pbo) (Spring Boot).
+Repo ini adalah **frontend**. Backend REST API-nya ada di [movtix-cinema-booking-api](https://github.com/JeffryVisnu/movtix-cinema-booking-api) (Spring Boot).
 
 ## ✨ Fitur
 
@@ -21,12 +21,12 @@ Repo ini adalah **frontend**. Backend REST API-nya ada di [tubes-pbo](https://gi
 
 ## 🚀 Menjalankan Secara Lokal
 
-1. Jalankan backend [tubes-pbo](https://github.com/JeffryVisnu/tubes-pbo) terlebih dahulu di `http://localhost:8080`.
+1. Jalankan backend [movtix-cinema-booking-api](https://github.com/JeffryVisnu/movtix-cinema-booking-api) terlebih dahulu di `http://localhost:8080`.
 2. Jalankan frontend:
 
 ```bash
-git clone https://github.com/JeffryVisnu/MovTix.git
-cd MovTix
+git clone https://github.com/JeffryVisnu/movtix-cinema-booking-web.git
+cd movtix-cinema-booking-web
 npm install
 npm start
 ```
